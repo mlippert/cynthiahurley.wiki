@@ -18,6 +18,8 @@ Should be the `AccountingItemNo` with a prefix of 'CY'
 ### WesternItemNo
 Should be the `AccountingItemNo`
 
+## Other Wine Attributes
+
 ### FOBPrice
 #### Calculating FOB
 Free on board (FOB) is the wine price that includes all costs up to being lifted onto a ship. To calculate FOB: add the ex-winery price, the delivery-to-port and ready-for-export costs such as documentation and the consolidated loading and transport costs from winery to port. The ex-winery price must be sufficient to deliver the desired profitability. Included in the costs should be some allowance for risks (i.e. exchange rates etc).
