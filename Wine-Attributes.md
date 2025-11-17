@@ -11,7 +11,10 @@ integer number starting at 1001. Used as the primary key for the Wine Table
 The unique Id assigned in the accounting package (currently Account Edge) for the wine.
 
 ### UPC
-The UPC for the wine. Oddly the UPC may be the same for multiple vintages of a wine.
+The 12 digit UPC-A (Universal Product Code) for the wine, may also be the EAN-13
+(European Article Number) superset of UPC-A which adds a 13th digit.
+
+Oddly the UPC may be the same for multiple vintages of a wine.
 
 
 ## Calculated Ids
@@ -162,6 +165,17 @@ e.g.
   VolumeInMilliliters: 3000  
   UnitType: BiB  
   VolumeUnitsOnLabel: L  
-  LabelVolumeConvFactor: 0.00033333333  
+  LabelVolumeConvFactor: 1000.0
 
+Or with the alternative attribute:  
+- Name: Bottle 750mL  
+  UnitType: Bottle  
+  VolumeUnitsOnLabel: mL  
+  VolumeInLabelUnits: 750  
+  VolumeInMilliliters: 750  
+- Name: BiB 3L  
+  UnitType: BiB  
+  VolumeUnitsOnLabel: L  
+  VolumeInLabelUnits: 3  
+  VolumeInMilliliters: 3000  
 
